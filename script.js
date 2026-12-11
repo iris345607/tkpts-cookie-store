@@ -4,42 +4,42 @@ const products = [
         name: 'Шоколадная крошка',
         price: 100,
         unit: 'шт',
-        image: 'images/cookie1.jpg'
+        image: 'cookie1.webp'
     },
     {
         id: 2,
         name: 'Имбирный пряник',
         price: 150,
         unit: 'шт',
-        image: 'images/cookie2.jpg'
+        image: 'cookie2.webp'
     },
     {
         id: 3,
         name: 'Ассорти',
         price: 500,
         unit: 'набор',
-        image: 'images/cookie3.jpg'
+        image: 'cookie3.webp'
     },
     {
         id: 4,
         name: 'Овсянное',
         price: 100,
         unit: 'шт',
-        image: 'images/cookie4.jpg'
+        image: 'cookie4.webp'
     },
     {
         id: 5,
         name: 'Домашнее',
         price: 200,
         unit: 'шт',
-        image: 'images/cookie5.jpg'
+        image: 'cookie5.webp'
     },
     {
         id: 6,
         name: 'С джемом',
         price: 300,
         unit: 'шт',
-        image: 'images/cookie6.jpg'
+        image: 'cookie6.webp'
     }
 ];
 
